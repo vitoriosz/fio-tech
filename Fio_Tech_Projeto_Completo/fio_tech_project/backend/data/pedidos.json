@@ -1,0 +1,82 @@
+[
+  {
+    "numero": "PED-0001",
+    "cliente": "Cliente Alfa",
+    "produto": "P001",
+    "quantidade": 600,
+    "data_pedido": "2026-11-01",
+    "data_entrega": "2026-11-20",
+    "prioridade": "normal",
+    "status": "em_producao"
+  },
+  {
+    "numero": "PED-0002",
+    "cliente": "Cliente Beta",
+    "produto": "P002",
+    "quantidade": 300,
+    "data_pedido": "2026-11-02",
+    "data_entrega": "2026-11-25",
+    "prioridade": "alta",
+    "status": "pendente"
+  },
+  {
+    "numero": "PED-0003",
+    "cliente": "Cliente Gama",
+    "produto": "P003",
+    "quantidade": 200,
+    "data_pedido": "2026-11-03",
+    "data_entrega": "2026-11-30",
+    "prioridade": "normal",
+    "status": "pendente"
+  },
+  {
+    "numero": "PED-0004",
+    "cliente": "Cliente Delta",
+    "produto": "P004",
+    "quantidade": 200,
+    "data_pedido": "2026-11-04",
+    "data_entrega": "2026-11-28",
+    "prioridade": "baixa",
+    "status": "pendente"
+  },
+  {
+    "numero": "PED-0005",
+    "cliente": "Atlética Central",
+    "produto": "P001",
+    "quantidade": 100,
+    "data_pedido": "2026-11-04",
+    "data_entrega": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente"
+  },
+  {
+    "numero": "PED-0006",
+    "cliente": "Loja Horizonte",
+    "produto": "P001",
+    "quantidade": 50,
+    "data_pedido": "2026-10-25",
+    "data_entrega": "2026-11-02",
+    "prioridade": "normal",
+    "status": "atendido"
+  },
+  {
+    "numero": "PED-0007",
+    "cliente": "Evento Sul",
+    "produto": "P004",
+    "quantidade": 70,
+    "data_pedido": "2026-11-01",
+    "data_entrega": "2026-11-18",
+    "prioridade": "baixa",
+    "status": "cancelado"
+  },
+  {
+    "numero": "PED-0008",
+    "cliente": "Coleção Verão",
+    "produto": "P004",
+    "quantidade": 100,
+    "data_pedido": "2026-11-03",
+    "data_entrega": "2026-12-01",
+    "prioridade": "normal",
+    "status": "pendente"
+  }
+]

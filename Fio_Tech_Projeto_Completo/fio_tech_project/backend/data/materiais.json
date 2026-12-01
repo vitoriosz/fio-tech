@@ -1,0 +1,100 @@
+[
+  {
+    "codigo": "M001",
+    "descricao": "Malha de algodão penteado 30.1",
+    "tipo": "materia_prima",
+    "unidade_medida": "KG",
+    "prazo_reposicao_dias": 7
+  },
+  {
+    "codigo": "M002",
+    "descricao": "Malha de moletom flanelado",
+    "tipo": "materia_prima",
+    "unidade_medida": "KG",
+    "prazo_reposicao_dias": 10
+  },
+  {
+    "codigo": "M003",
+    "descricao": "Ribana de algodão",
+    "tipo": "materia_prima",
+    "unidade_medida": "KG",
+    "prazo_reposicao_dias": 5
+  },
+  {
+    "codigo": "M004",
+    "descricao": "Linha de costura (cone)",
+    "tipo": "materia_prima",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 4
+  },
+  {
+    "codigo": "M005",
+    "descricao": "Tinta plastisol para serigrafia",
+    "tipo": "materia_prima",
+    "unidade_medida": "KG",
+    "prazo_reposicao_dias": 7
+  },
+  {
+    "codigo": "M006",
+    "descricao": "Lona de algodão cru",
+    "tipo": "materia_prima",
+    "unidade_medida": "M",
+    "prazo_reposicao_dias": 6
+  },
+  {
+    "codigo": "M007",
+    "descricao": "Entretela termocolante",
+    "tipo": "materia_prima",
+    "unidade_medida": "M",
+    "prazo_reposicao_dias": 7
+  },
+  {
+    "codigo": "M008",
+    "descricao": "Etiqueta tecida da marca",
+    "tipo": "componente",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 3
+  },
+  {
+    "codigo": "M009",
+    "descricao": "Cordão de algodão para capuz",
+    "tipo": "componente",
+    "unidade_medida": "M",
+    "prazo_reposicao_dias": 7
+  },
+  {
+    "codigo": "M010",
+    "descricao": "Ilhós metálico",
+    "tipo": "componente",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 5
+  },
+  {
+    "codigo": "M011",
+    "descricao": "Fecho regulador de boné",
+    "tipo": "componente",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 6
+  },
+  {
+    "codigo": "M012",
+    "descricao": "Linha de bordado (cone)",
+    "tipo": "materia_prima",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 5
+  },
+  {
+    "codigo": "M013",
+    "descricao": "Saco plástico individual",
+    "tipo": "embalagem",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 3
+  },
+  {
+    "codigo": "M014",
+    "descricao": "Caixa de papelão para envio",
+    "tipo": "embalagem",
+    "unidade_medida": "UN",
+    "prazo_reposicao_dias": 5
+  }
+]

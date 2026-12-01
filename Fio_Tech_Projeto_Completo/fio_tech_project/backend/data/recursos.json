@@ -1,0 +1,37 @@
+[
+  {
+    "codigo": "R01",
+    "descricao": "Mesa de corte automática",
+    "tipo": "maquina",
+    "capacidade_horas_dia": 16,
+    "status": "disponivel"
+  },
+  {
+    "codigo": "R02",
+    "descricao": "Estamparia serigráfica",
+    "tipo": "maquina",
+    "capacidade_horas_dia": 16,
+    "status": "disponivel"
+  },
+  {
+    "codigo": "R03",
+    "descricao": "Célula de costura",
+    "tipo": "equipe",
+    "capacidade_horas_dia": 16,
+    "status": "disponivel"
+  },
+  {
+    "codigo": "R04",
+    "descricao": "Bordado computadorizado",
+    "tipo": "maquina",
+    "capacidade_horas_dia": 16,
+    "status": "manutencao"
+  },
+  {
+    "codigo": "R05",
+    "descricao": "Acabamento e embalagem",
+    "tipo": "equipe",
+    "capacidade_horas_dia": 8,
+    "status": "disponivel"
+  }
+]

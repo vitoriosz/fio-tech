@@ -1,0 +1,122 @@
+[
+  {
+    "codigo": "P001",
+    "descricao": "Camiseta oversized de algodão",
+    "unidade_medida": "UN",
+    "lote_minimo": 50,
+    "ativo": true,
+    "linha_producao": "L1",
+    "roteiro": [
+      {
+        "sequencia": 1,
+        "recurso": "R01",
+        "tempo_unitario_min": 1.5
+      },
+      {
+        "sequencia": 2,
+        "recurso": "R02",
+        "tempo_unitario_min": 2
+      },
+      {
+        "sequencia": 3,
+        "recurso": "R03",
+        "tempo_unitario_min": 3
+      },
+      {
+        "sequencia": 4,
+        "recurso": "R05",
+        "tempo_unitario_min": 1
+      }
+    ]
+  },
+  {
+    "codigo": "P002",
+    "descricao": "Moletom canguru com capuz",
+    "unidade_medida": "UN",
+    "lote_minimo": 30,
+    "ativo": true,
+    "linha_producao": "L1",
+    "roteiro": [
+      {
+        "sequencia": 1,
+        "recurso": "R01",
+        "tempo_unitario_min": 1.5
+      },
+      {
+        "sequencia": 2,
+        "recurso": "R02",
+        "tempo_unitario_min": 2
+      },
+      {
+        "sequencia": 3,
+        "recurso": "R03",
+        "tempo_unitario_min": 3
+      },
+      {
+        "sequencia": 4,
+        "recurso": "R05",
+        "tempo_unitario_min": 1
+      }
+    ]
+  },
+  {
+    "codigo": "P003",
+    "descricao": "Boné aba curva bordado",
+    "unidade_medida": "UN",
+    "lote_minimo": 50,
+    "ativo": true,
+    "linha_producao": "L2",
+    "roteiro": [
+      {
+        "sequencia": 1,
+        "recurso": "R01",
+        "tempo_unitario_min": 1.5
+      },
+      {
+        "sequencia": 2,
+        "recurso": "R04",
+        "tempo_unitario_min": 2
+      },
+      {
+        "sequencia": 3,
+        "recurso": "R03",
+        "tempo_unitario_min": 3
+      },
+      {
+        "sequencia": 4,
+        "recurso": "R05",
+        "tempo_unitario_min": 1
+      }
+    ]
+  },
+  {
+    "codigo": "P004",
+    "descricao": "Ecobag de lona estampada",
+    "unidade_medida": "UN",
+    "lote_minimo": 50,
+    "ativo": true,
+    "linha_producao": "L2",
+    "roteiro": [
+      {
+        "sequencia": 1,
+        "recurso": "R01",
+        "tempo_unitario_min": 1.5
+      },
+      {
+        "sequencia": 2,
+        "recurso": "R02",
+        "tempo_unitario_min": 2
+      },
+      {
+        "sequencia": 3,
+        "recurso": "R03",
+        "tempo_unitario_min": 3
+      },
+      {
+        "sequencia": 4,
+        "recurso": "R05",
+        "tempo_unitario_min": 1
+      }
+    ]
+  }
+]

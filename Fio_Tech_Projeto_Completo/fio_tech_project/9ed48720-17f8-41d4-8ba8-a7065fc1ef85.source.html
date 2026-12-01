@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Tela 1 - Visão geral do PCP</title><script src="5df94983-2e55-4e8d-8148-ffd7687e4a72"></script></head><body><x-dc><helmet><style>
+body{margin:0}
+button{font:inherit;cursor:pointer}
+.r{width:1280px;height:800px;display:flex;font-family:system-ui,Arial,sans-serif;color:#1d2733;background:#fff;box-sizing:border-box}
+.w{width:900px;display:flex;border-right:2px solid #c9d1db}
+.sb{width:170px;position:relative;background:#26364a;color:#dbe4ef;padding:16px 12px;font-size:13px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box}
+.sb b{color:#fff;font-size:17px;margin:0 0 10px 14px}
+.sb div{padding:8px 10px;border-radius:4px}
+.sb .on{background:#3a5f8f;color:#fff}
+.m{flex:1;padding:18px;display:flex;flex-direction:column;gap:12px;background:#f6f8fa;font-size:12px;box-sizing:border-box}
+.h{font-size:19px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.c{background:#fff;border:1.5px solid #b9c3cf;border-radius:6px;padding:10px;position:relative}
+.n{position:absolute;top:-9px;left:-9px;width:22px;height:22px;border-radius:50%;background:#b4400e;color:#fff;font:700 12px/22px system-ui;text-align:center}
+.sb .n{top:6px;left:6px}
+.p{position:relative}
+.g{display:grid;gap:12px}
+.bt{border:1.5px solid #3a5f8f;border-radius:4px;padding:5px 10px;color:#3a5f8f;font-size:12px;background:#fff}
+.pr{background:#3a5f8f;color:#fff}
+table{border-collapse:collapse;width:100%}
+td,th{padding:5px 6px;border-bottom:1px solid #dde3ea;text-align:left;font-size:11.5px}
+th{background:#e9eef4}
+.t{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;font-weight:600}
+.ok{background:#d7efdc;color:#16502a}.bad{background:#f8d9d6;color:#7a1810}.wn{background:#fbe8b9;color:#5c3d00}.bl{background:#d6e4f5;color:#16365c}.gy{background:#e3e7ec;color:#333}
+.bar{height:8px;background:#dde3ea;border-radius:4px;min-width:60px}
+.bar i{display:block;height:8px;background:#3a5f8f;border-radius:4px}
+.k{font-size:26px;font-weight:700}
+.f{border:1.5px solid #b9c3cf;border-radius:4px;padding:5px 8px;background:#fff;color:#55616f}
+.sel td{background:#e6eefa}
+.l{flex:1;padding:22px;background:#eef2f7;font-size:12.5px;line-height:1.4;box-sizing:border-box}
+.l h2{margin:0 0 4px;font-size:17px}
+.l p{margin:0 0 7px}
+.l i{color:#3a5f8f}
+.q{display:inline-block;width:18px;height:18px;border-radius:50%;background:#b4400e;color:#fff;font:700 11px/18px system-ui;text-align:center;margin-right:6px}
+</style></helmet><div class="r"><div class="w">
+<div class="sb"><span class="n">1</span><b>Fio Tech</b>
+<div class="on">Visão geral do PCP</div>
+<div>Pedidos</div>
+<div>Estoque</div>
+<div>Ordens de produção</div>
+<div>Acompanhamento</div>
+<div style="margin-top:auto;font-size:11px">Linha: Todas · L1 · L2</div></div>
+<div class="m">
+<div class="c h"><span class="n">2</span><span>Visão geral do PCP</span><span style="font-size:12px;font-weight:400"><button class="bt pr">Todas</button> <button class="bt">L1</button> <button class="bt">L2</button> &nbsp; Posição do estoque: 03/11/2026</span></div>
+<div class="g p" style="grid-template-columns:repeat(5,1fr)"><span class="n">3</span>
+<div class="c"><div class="k">4</div>Pedidos pendentes</div>
+<div class="c"><div class="k">1</div>Ordens em produção</div>
+<div class="c"><div class="k">2</div>Prazo em risco</div>
+<div class="c"><div class="k">2</div>Materiais em falta</div>
+<div class="c"><div class="k">1</div>Recurso em manutenção</div></div>
+<div class="g" style="grid-template-columns:1.3fr 1fr">
+<div class="c"><span class="n">4</span><b>Atenção necessária</b>
+<p><span class="t bad">Falta</span> PED-0002 · Moletom (P002): faltam 80,6 kg de M002 e 80 m de M009</p>
+<p><span class="t wn">Capacidade</span> PED-0003 · Boné (P003) passa pelo bordado R04, em manutenção</p>
+<p><span class="t bad">Prazo</span> OP-0004 termina em 27/11, depois da entrega (25/11)</p>
+<p><span class="t wn">Mínimo</span> M009 abaixo do estoque mínimo (400 de 500)</p></div>
+<div class="c"><span class="n">5</span><b>Progresso por linha</b>
+<p>L1 Vestuário · 50%</p><div class="bar"><i style="width:50%"></i></div>
+<p>L2 Acessórios · 0%</p><div class="bar"><i style="width:3%"></i></div>
+<p style="color:#55616f">Produzido ÷ planejado das ordens abertas</p></div></div>
+<div class="c"><span class="n">6</span><b>Próximas ordens na programação</b>
+<sc-raw-table><sc-raw-tr><sc-raw-th>Seq</sc-raw-th><sc-raw-th>OP</sc-raw-th><sc-raw-th>Produto</sc-raw-th><sc-raw-th>Linha</sc-raw-th><sc-raw-th>Fim prev.</sc-raw-th><sc-raw-th>Progresso</sc-raw-th><sc-raw-th>Status</sc-raw-th></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>1</sc-raw-td><sc-raw-td>OP-0001</sc-raw-td><sc-raw-td>P001 Camiseta</sc-raw-td><sc-raw-td>L1</sc-raw-td><sc-raw-td>12/11</sc-raw-td><sc-raw-td>300/600</sc-raw-td><sc-raw-td><span class="t bl">Em produção</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>2</sc-raw-td><sc-raw-td>OP-0004</sc-raw-td><sc-raw-td>P002 Moletom</sc-raw-td><sc-raw-td>L1</sc-raw-td><sc-raw-td>27/11</sc-raw-td><sc-raw-td>0/300</sc-raw-td><sc-raw-td><span class="t gy">Planejada</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>3</sc-raw-td><sc-raw-td>OP-0003</sc-raw-td><sc-raw-td>P003 Boné</sc-raw-td><sc-raw-td>L2</sc-raw-td><sc-raw-td>24/11</sc-raw-td><sc-raw-td>0/200</sc-raw-td><sc-raw-td><span class="t bl">Liberada</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>4</sc-raw-td><sc-raw-td>OP-0002</sc-raw-td><sc-raw-td>P004 Ecobag</sc-raw-td><sc-raw-td>L2</sc-raw-td><sc-raw-td>17/11</sc-raw-td><sc-raw-td>0/200</sc-raw-td><sc-raw-td><span class="t gy">Planejada</span></sc-raw-td></sc-raw-tr></sc-raw-table></div>
+</div></div>
+<div class="l"><h2>Tela 1 · Visão geral do PCP</h2><p><i>Painel inicial. Responde "o que exige atenção hoje?"</i></p>
+<p><span class="q">1</span><b>Menu lateral + filtro de linha.</b> 5 telas do sistema; item ativo destacado. Clique → troca de tela. Linha (Todas/L1/L2) vale para todas as telas.</p>
+<p><span class="q">2</span><b>Cabeçalho.</b> Título, seletor de linha (requisito extra) e data da posição do estoque. Clique em L1/L2 → recalcula cartões, alertas e tabela.</p>
+<p><span class="q">3</span><b>Cartões-resumo.</b> Cada um é clicável: Pedidos pendentes → Tela 2; Em produção e Prazo em risco → Tela 3 já filtrada; Materiais em falta → Estoque; Recurso em manutenção → Acompanhamento.</p>
+<p><span class="q">4</span><b>Atenção necessária.</b> Lista de falta, capacidade, prazo e estoque mínimo. Clique na linha → abre o pedido (Tela 2) ou a ordem (Tela 3) com o problema em destaque.</p>
+<p><span class="q">5</span><b>Progresso por linha.</b> Barras L1 e L2. Clique na barra → filtra a linha.</p>
+<p><span class="q">6</span><b>Próximas ordens.</b> Resumo da sequência. Clique na linha → abre a edição da ordem na Tela 3.</p>
+<p><b>Ligação com o projeto:</b> é a "visão geral do PCP" (passo 8 do fluxo). Resolve o problema da Vento Sul: hoje a falta de malha ou o bordado parado só aparecem na costura. Aqui os dados de pedidos, estoque e recursos ficam reunidos e o risco aparece antes.</p></div>
+</div></x-dc><script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:800}}">class Component extends DCLogic { renderVals() { return {}; } }</script>
+</body></html>

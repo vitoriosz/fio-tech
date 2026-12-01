@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Tela 2 - Pedidos, necessidades e estoque</title><script src="38d430eb-ece8-4da8-8577-99a6aaaa50bd"></script></head><body><x-dc><helmet><style>
+body{margin:0}
+button{font:inherit;cursor:pointer}
+.r{width:1280px;height:800px;display:flex;font-family:system-ui,Arial,sans-serif;color:#1d2733;background:#fff;box-sizing:border-box}
+.w{width:900px;display:flex;border-right:2px solid #c9d1db}
+.sb{width:170px;position:relative;background:#26364a;color:#dbe4ef;padding:16px 12px;font-size:13px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box}
+.sb b{color:#fff;font-size:17px;margin:0 0 10px 14px}
+.sb div{padding:8px 10px;border-radius:4px}
+.sb .on{background:#3a5f8f;color:#fff}
+.m{flex:1;padding:18px;display:flex;flex-direction:column;gap:12px;background:#f6f8fa;font-size:12px;box-sizing:border-box}
+.h{font-size:19px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.c{background:#fff;border:1.5px solid #b9c3cf;border-radius:6px;padding:10px;position:relative}
+.n{position:absolute;top:-9px;left:-9px;width:22px;height:22px;border-radius:50%;background:#b4400e;color:#fff;font:700 12px/22px system-ui;text-align:center}
+.sb .n{top:6px;left:6px}
+.p{position:relative}
+.g{display:grid;gap:12px}
+.bt{border:1.5px solid #3a5f8f;border-radius:4px;padding:5px 10px;color:#3a5f8f;font-size:12px;background:#fff}
+.pr{background:#3a5f8f;color:#fff}
+table{border-collapse:collapse;width:100%}
+td,th{padding:5px 6px;border-bottom:1px solid #dde3ea;text-align:left;font-size:11.5px}
+th{background:#e9eef4}
+.t{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;font-weight:600}
+.ok{background:#d7efdc;color:#16502a}.bad{background:#f8d9d6;color:#7a1810}.wn{background:#fbe8b9;color:#5c3d00}.bl{background:#d6e4f5;color:#16365c}.gy{background:#e3e7ec;color:#333}
+.bar{height:8px;background:#dde3ea;border-radius:4px;min-width:60px}
+.bar i{display:block;height:8px;background:#3a5f8f;border-radius:4px}
+.k{font-size:26px;font-weight:700}
+.f{border:1.5px solid #b9c3cf;border-radius:4px;padding:5px 8px;background:#fff;color:#55616f}
+.sel td{background:#e6eefa}
+.l{flex:1;padding:22px;background:#eef2f7;font-size:12.5px;line-height:1.4;box-sizing:border-box}
+.l h2{margin:0 0 4px;font-size:17px}
+.l p{margin:0 0 7px}
+.l i{color:#3a5f8f}
+.q{display:inline-block;width:18px;height:18px;border-radius:50%;background:#b4400e;color:#fff;font:700 11px/18px system-ui;text-align:center;margin-right:6px}
+</style></helmet><div class="r"><div class="w">
+<div class="sb"><span class="n">1</span><b>Fio Tech</b>
+<div>Visão geral do PCP</div>
+<div class="on">Pedidos</div>
+<div>Estoque</div>
+<div>Ordens de produção</div>
+<div>Acompanhamento</div>
+<div style="margin-top:auto;font-size:11px">Linha: Todas · L1 · L2</div></div>
+<div class="m">
+<div class="h">Pedidos pendentes</div>
+<div class="c" style="display:flex;gap:8px;flex-wrap:wrap"><span class="n">2</span><span class="f">Buscar pedido ou cliente</span><span class="f">Produto ▾</span><span class="f">Prioridade ▾</span><span class="f">Linha ▾</span><span class="f">Só com falta ☐</span></div>
+<div class="c"><span class="n">3</span><sc-raw-table><sc-raw-tr><sc-raw-th>Pedido</sc-raw-th><sc-raw-th>Cliente</sc-raw-th><sc-raw-th>Produto</sc-raw-th><sc-raw-th>Qtd</sc-raw-th><sc-raw-th>Entrega</sc-raw-th><sc-raw-th>Prior.</sc-raw-th><sc-raw-th>Estoque</sc-raw-th></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>PED-0001</sc-raw-td><sc-raw-td>Cliente Alfa</sc-raw-td><sc-raw-td>P001 Camiseta</sc-raw-td><sc-raw-td>600</sc-raw-td><sc-raw-td>20/11</sc-raw-td><sc-raw-td>normal</sc-raw-td><sc-raw-td><span class="t ok">Atendível</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr class="sel"><sc-raw-td>PED-0002</sc-raw-td><sc-raw-td>Cliente Beta</sc-raw-td><sc-raw-td>P002 Moletom</sc-raw-td><sc-raw-td>300</sc-raw-td><sc-raw-td>25/11</sc-raw-td><sc-raw-td>alta</sc-raw-td><sc-raw-td><span class="t bad">Falta</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>PED-0003</sc-raw-td><sc-raw-td>Cliente Gama</sc-raw-td><sc-raw-td>P003 Boné</sc-raw-td><sc-raw-td>200</sc-raw-td><sc-raw-td>30/11</sc-raw-td><sc-raw-td>normal</sc-raw-td><sc-raw-td><span class="t wn">Restrição R04</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>PED-0004</sc-raw-td><sc-raw-td>Cliente Delta</sc-raw-td><sc-raw-td>P004 Ecobag</sc-raw-td><sc-raw-td>200</sc-raw-td><sc-raw-td>28/11</sc-raw-td><sc-raw-td>baixa</sc-raw-td><sc-raw-td><span class="t ok">Atendível</span></sc-raw-td></sc-raw-tr></sc-raw-table></div>
+<div class="c"><span class="n">4</span><b>PED-0002 · Moletom canguru (P002) · 300 un</b>
+<div style="margin:8px 0"><button class="bt">Estrutura do produto</button> <button class="bt pr">Necessidades e estoque</button> <button class="bt">Roteiro</button></div>
+<div class="p"><span class="n">5</span><sc-raw-table><sc-raw-tr><sc-raw-th>Material</sc-raw-th><sc-raw-th>Necessário</sc-raw-th><sc-raw-th>Saldo livre</sc-raw-th><sc-raw-th>Falta</sc-raw-th><sc-raw-th>Situação</sc-raw-th></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>M002 Malha de moletom</sc-raw-td><sc-raw-td>210,6 kg</sc-raw-td><sc-raw-td>130 kg</sc-raw-td><sc-raw-td>80,6 kg</sc-raw-td><sc-raw-td><span class="t bad">FALTA</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>M009 Cordão de algodão</sc-raw-td><sc-raw-td>480 m</sc-raw-td><sc-raw-td>400 m</sc-raw-td><sc-raw-td>80 m</sc-raw-td><sc-raw-td><span class="t bad">FALTA</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>M003 Ribana de algodão</sc-raw-td><sc-raw-td>31,5 kg</sc-raw-td><sc-raw-td>45 kg</sc-raw-td><sc-raw-td>-</sc-raw-td><sc-raw-td><span class="t ok">OK</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>M004 Linha de costura</sc-raw-td><sc-raw-td>12 un</sc-raw-td><sc-raw-td>68 un</sc-raw-td><sc-raw-td>-</sc-raw-td><sc-raw-td><span class="t ok">OK</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td colspan="5" style="color:#55616f">+ 5 materiais (M005, M008, M010, M013, M014) · todos OK</sc-raw-td></sc-raw-tr></sc-raw-table></div>
+<div class="p" style="margin-top:10px;background:#fbe8b9;padding:8px;border-radius:4px"><span class="n">6</span>M002 tem reposição de 10 dias: pode não chegar antes da entrega de 25/11.</div>
+<div class="p" style="margin-top:10px;display:flex;gap:8px;justify-content:flex-end"><span class="n">7</span><button class="bt">Ver na programação</button><button class="bt pr">Gerar ordem de produção</button></div></div>
+</div></div>
+<div class="l"><h2>Tela 2 · Pedidos, necessidades e estoque</h2><p><i>Passos 1 a 4 do fluxo na mesma tela: pedido → estrutura → cálculo → estoque.</i></p>
+<p><span class="q">1</span><b>Menu lateral.</b> "Pedidos" ativo; mantém o filtro de linha.</p>
+<p><span class="q">2</span><b>Filtros.</b> Busca, produto, prioridade, linha e "Só com falta". Digitar/escolher → a tabela filtra na hora.</p>
+<p><span class="q">3</span><b>Tabela de pedidos pendentes.</b> Cliente, produto, quantidade e prazo (requisito de consulta) + coluna Estoque com etiqueta Atendível, Falta ou Restrição R04. Clique na linha → carrega o detalhe abaixo.</p>
+<p><span class="q">4</span><b>Detalhe do pedido.</b> Três abas: Estrutura (materiais e quantidades), Necessidades e estoque (aba ativa) e Roteiro (recursos e tempos).</p>
+<p><span class="q">5</span><b>Necessário × saldo livre.</b> Necessidade = qtd × quantidade × (1 + perda ÷ 100); saldo livre = disponível − reservado. Linhas em falta ficam no topo e em vermelho.</p>
+<p><span class="q">6</span><b>Aviso de reposição.</b> Usa o prazo de reposição do material (M002 = 10 dias).</p>
+<p><span class="q">7</span><b>Ações.</b> "Gerar ordem de produção" → cria a OP e abre a Tela 3 (com falta, pede confirmação). "Ver na programação" → Tela 3.</p>
+<p><b>Ligação com o projeto:</b> cobre consulta de pedidos, estrutura, cálculo de necessidades e verificação de estoque. Mostra os casos do estudo: PED-0001 atendível e moletom com falta de malha e cordão.</p></div>
+</div></x-dc><script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:800}}">class Component extends DCLogic { renderVals() { return {}; } }</script>
+</body></html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Tela 3 - Ordens de produção e programação</title><script src="e93df4a2-ee0c-4de3-b2b1-b8e1f6bc99c9"></script></head><body><x-dc><helmet><style>
+body{margin:0}
+button{font:inherit;cursor:pointer}
+.r{width:1280px;height:800px;display:flex;font-family:system-ui,Arial,sans-serif;color:#1d2733;background:#fff;box-sizing:border-box}
+.w{width:900px;display:flex;border-right:2px solid #c9d1db}
+.sb{width:170px;position:relative;background:#26364a;color:#dbe4ef;padding:16px 12px;font-size:13px;display:flex;flex-direction:column;gap:6px;box-sizing:border-box}
+.sb b{color:#fff;font-size:17px;margin:0 0 10px 14px}
+.sb div{padding:8px 10px;border-radius:4px}
+.sb .on{background:#3a5f8f;color:#fff}
+.m{flex:1;padding:18px;display:flex;flex-direction:column;gap:12px;background:#f6f8fa;font-size:12px;box-sizing:border-box}
+.h{font-size:19px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.c{background:#fff;border:1.5px solid #b9c3cf;border-radius:6px;padding:10px;position:relative}
+.n{position:absolute;top:-9px;left:-9px;width:22px;height:22px;border-radius:50%;background:#b4400e;color:#fff;font:700 12px/22px system-ui;text-align:center}
+.sb .n{top:6px;left:6px}
+.p{position:relative}
+.g{display:grid;gap:12px}
+.bt{border:1.5px solid #3a5f8f;border-radius:4px;padding:5px 10px;color:#3a5f8f;font-size:12px;background:#fff}
+.pr{background:#3a5f8f;color:#fff}
+table{border-collapse:collapse;width:100%}
+td,th{padding:5px 6px;border-bottom:1px solid #dde3ea;text-align:left;font-size:11.5px}
+th{background:#e9eef4}
+.t{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;font-weight:600}
+.ok{background:#d7efdc;color:#16502a}.bad{background:#f8d9d6;color:#7a1810}.wn{background:#fbe8b9;color:#5c3d00}.bl{background:#d6e4f5;color:#16365c}.gy{background:#e3e7ec;color:#333}
+.bar{height:8px;background:#dde3ea;border-radius:4px;min-width:60px}
+.bar i{display:block;height:8px;background:#3a5f8f;border-radius:4px}
+.k{font-size:26px;font-weight:700}
+.f{border:1.5px solid #b9c3cf;border-radius:4px;padding:5px 8px;background:#fff;color:#55616f}
+.sel td{background:#e6eefa}
+.l{flex:1;padding:22px;background:#eef2f7;font-size:12.5px;line-height:1.4;box-sizing:border-box}
+.l h2{margin:0 0 4px;font-size:17px}
+.l p{margin:0 0 7px}
+.l i{color:#3a5f8f}
+.q{display:inline-block;width:18px;height:18px;border-radius:50%;background:#b4400e;color:#fff;font:700 11px/18px system-ui;text-align:center;margin-right:6px}
+</style></helmet><div class="r"><div class="w">
+<div class="sb"><span class="n">1</span><b>Fio Tech</b>
+<div>Visão geral do PCP</div>
+<div>Pedidos</div>
+<div>Estoque</div>
+<div class="on">Ordens de produção</div>
+<div>Acompanhamento</div>
+<div style="margin-top:auto;font-size:11px">Linha: Todas · L1 · L2</div></div>
+<div class="m">
+<div class="c h"><span class="n">2</span><span>Ordens de produção e programação</span><span><button class="bt pr">Lista</button> <button class="bt">Linha do tempo</button> <button class="bt">+ Nova ordem</button></span></div>
+<div class="p" style="display:flex;gap:6px"><span class="n">3</span><button class="bt pr">Todas 5</button><button class="bt">Planejada 2</button><button class="bt">Liberada 1</button><button class="bt">Em produção 1</button><button class="bt">Concluída 1</button><button class="bt">Atrasada 0</button></div>
+<div class="c" style="display:flex;gap:8px;justify-content:space-between"><span class="n">4</span><span>R01 Corte <span class="t ok">ok</span></span><span>R02 Estamparia <span class="t ok">ok</span></span><span>R03 Costura <span class="t ok">ok</span></span><span>R04 Bordado <span class="t wn">manutenção</span></span><span>R05 Acabamento <span class="t ok">ok</span></span></div>
+<div class="c"><span class="n">5</span><sc-raw-table><sc-raw-tr><sc-raw-th>Seq</sc-raw-th><sc-raw-th>OP / Pedido</sc-raw-th><sc-raw-th>Produto · Linha</sc-raw-th><sc-raw-th>Início → Fim</sc-raw-th><sc-raw-th>Entrega</sc-raw-th><sc-raw-th>Progresso</sc-raw-th><sc-raw-th>Status</sc-raw-th></sc-raw-tr>
+<sc-raw-tr><sc-raw-td><button class="bt">▲</button><button class="bt">▼</button> 1</sc-raw-td><sc-raw-td>OP-0001<br>PED-0001</sc-raw-td><sc-raw-td>P001 Camiseta · L1</sc-raw-td><sc-raw-td>02/11 → 12/11</sc-raw-td><sc-raw-td>20/11</sc-raw-td><sc-raw-td>300/600<div class="bar"><i style="width:50%"></i></div></sc-raw-td><sc-raw-td><span class="t bl">Em produção</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr class="sel"><sc-raw-td><button class="bt">▲</button><button class="bt">▼</button> 2</sc-raw-td><sc-raw-td>OP-0004<br>PED-0002</sc-raw-td><sc-raw-td>P002 Moletom · L1</sc-raw-td><sc-raw-td>16/11 → 27/11</sc-raw-td><sc-raw-td>25/11</sc-raw-td><sc-raw-td>0/300<div class="bar"><i style="width:0"></i></div></sc-raw-td><sc-raw-td><span class="t bad">Após entrega</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td><button class="bt">▲</button><button class="bt">▼</button> 3</sc-raw-td><sc-raw-td>OP-0003<br>PED-0003</sc-raw-td><sc-raw-td>P003 Boné · L2</sc-raw-td><sc-raw-td>18/11 → 24/11</sc-raw-td><sc-raw-td>30/11</sc-raw-td><sc-raw-td>0/200<div class="bar"><i style="width:0"></i></div></sc-raw-td><sc-raw-td><span class="t wn">Liberada · R04</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td><button class="bt">▲</button><button class="bt">▼</button> 4</sc-raw-td><sc-raw-td>OP-0002<br>estoque</sc-raw-td><sc-raw-td>P004 Ecobag · L2</sc-raw-td><sc-raw-td>13/11 → 17/11</sc-raw-td><sc-raw-td>-</sc-raw-td><sc-raw-td>0/200<div class="bar"><i style="width:0"></i></div></sc-raw-td><sc-raw-td><span class="t gy">Planejada</span></sc-raw-td></sc-raw-tr>
+<sc-raw-tr><sc-raw-td>-</sc-raw-td><sc-raw-td>OP-0005<br>PED-0001</sc-raw-td><sc-raw-td>P001 Camiseta · L1</sc-raw-td><sc-raw-td>27/10 → 30/10</sc-raw-td><sc-raw-td>-</sc-raw-td><sc-raw-td>48/50<div class="bar"><i style="width:96%"></i></div></sc-raw-td><sc-raw-td><span class="t ok">Concluída</span></sc-raw-td></sc-raw-tr></sc-raw-table></div>
+<div class="c"><span class="n">6</span><b>Editar programação · OP-0004</b>
+<div class="g" style="grid-template-columns:repeat(4,1fr);margin:8px 0"><span class="f">Início previsto 16/11</span><span class="f">Fim previsto 27/11</span><span class="f">Prioridade: alta ▾</span><span class="f">Recursos R01→R02→R03→R05</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center"><span class="t bad">Fim previsto (27/11) é posterior à entrega do PED-0002 (25/11)</span><span><button class="bt">Cancelar</button> <button class="bt pr">Salvar</button></span></div></div>
+</div></div>
+<div class="l"><h2>Tela 3 · Ordens e programação</h2><p><i>Passos 5 a 7 do fluxo: ordens, sequenciamento e controle de prazos.</i></p>
+<p><span class="q">1</span><b>Menu lateral.</b> "Ordens de produção" ativo.</p>
+<p><span class="q">2</span><b>Cabeçalho e ações.</b> Alterna Lista e Linha do tempo (barras por recurso/linha). "+ Nova ordem" abre formulário de OP (produto, qtd ≥ lote mínimo, pedido ou estoque).</p>
+<p><span class="q">3</span><b>Filtros de status.</b> Chips com contador: planejada, liberada, em produção, concluída, atrasada. Clique → filtra a tabela.</p>
+<p><span class="q">4</span><b>Faixa de recursos.</b> R01 a R05 com situação. Clique em um recurso → mostra só as ordens que passam por ele. R04 em manutenção sinaliza a restrição.</p>
+<p><span class="q">5</span><b>Tabela sequenciada.</b> ▲/▼ mudam a sequência de programação. Progresso mostra produzido ÷ planejado com barra; a etiqueta vermelha "Após entrega" marca fim previsto posterior ao pedido. Clique na linha → abre a edição (6).</p>
+<p><span class="q">6</span><b>Edição da programação.</b> Datas, prioridade e recursos. O aviso é recalculado ao mudar as datas. Salvar → grava no banco; continua na próxima execução.</p>
+<p><b>Ligação com o projeto:</b> cobre ordens, programação, sequenciamento, acompanhamento, progresso e controle de prazos. A coluna Linha (L1/L2) atende o requisito extra e a faixa de recursos mostra o problema do bordado da Vento Sul.</p></div>
+</div></x-dc><script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:800}}">class Component extends DCLogic { renderVals() { return {}; } }</script>
+</body></html>
