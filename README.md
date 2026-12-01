@@ -159,9 +159,7 @@ Os dados são fictícios; cada pedido corresponde a um único produto; a estrutu
 
 ## Uso de IA
 
-Foi utilizado o **ChatGPT (OpenAI, GPT-6)** como apoio à leitura e organização da especificação, geração dos dados de exemplo, implementação da API, da interface, dos testes e deste README. A conferência incluiu testes automatizados no back-end e conferência dos cenários obrigatórios do estudo de caso. **O grupo deve conferir manualmente o fluxo no navegador após instalar as dependências, corrigir eventuais incompatibilidades do ambiente e registrar os testes efetivamente realizados antes da entrega.** O HTML do protótipo original foi usado como referência de estrutura visual.
-
-Também foi utilizado o *Claude (Anthropic)* como apoio na revisão do código (back-end, front-end e comparação com os protótipos), na execução dos testes automatizados (pytest) e do build do front-end, na organização da estrutura de pastas do projeto e na orientação para instalar e executar o sistema (VS Code e GitHub Codespaces). Os resultados e sugestões foram conferidos pelo grupo.
+Foi utilizado o **ChatGPT (OpenAI, GPT-6)** como apoio à leitura e organização da especificação, geração dos dados de exemplo, implementação da API, da interface, dos testes e deste README. A conferência incluiu testes automatizados no back-end e conferência dos cenários obrigatórios do estudo de caso.  O HTML do protótipo original foi usado como referência de estrutura visual. Também foi utilizado o *Claude (Anthropic)* como apoio na revisão do código (back-end, front-end e comparação com os protótipos), na execução dos testes automatizados (pytest) e do build do front-end, na organização da estrutura de pastas do projeto e na orientação para instalar e executar o sistema (VS Code e GitHub Codespaces). Os resultados e sugestões foram conferidos pelo grupo.
 
 ## Testes realizados
 
@@ -171,4 +169,4 @@ Também foi utilizado o *Claude (Anthropic)* como apoio na revisão do código (
 
 ## Observações de entrega
 
-A pasta é um **projeto-fonte** pronto para instalar e executar localmente; não é um site hospedado. A aplicação precisa ser iniciada com dois terminais (API e interface). A instalação das dependências do Node.js requer acesso ao registro de pacotes npm. O repositório remoto GitHub e o link compartilhado do Trello devem ser adicionados pelo grupo no momento da entrega.
+A pasta é um **projeto-fonte** pronto para instalar e executar localmente; não é um site hospedado. A aplicação precisa ser iniciada com dois terminais (API e interface). A instalação das dependências do Node.js requer acesso ao registro de pacotes npm. O repositório remoto GitHub deve ser adicionados pelo grupo no momento da entrega.
