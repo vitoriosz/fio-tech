@@ -1,0 +1,13 @@
+# dependências e ambientes
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# gerados na execução
+dist/
+*.sqlite3
+
+# sistema
+.DS_Store
+Thumbs.db
