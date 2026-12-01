@@ -161,6 +161,14 @@ Os dados são fictícios; cada pedido corresponde a um único produto; a estrutu
 
 Foi utilizado o **ChatGPT (OpenAI, GPT-6)** como apoio à leitura e organização da especificação, geração dos dados de exemplo, implementação da API, da interface, dos testes e deste README. A conferência incluiu testes automatizados no back-end e conferência dos cenários obrigatórios do estudo de caso. **O grupo deve conferir manualmente o fluxo no navegador após instalar as dependências, corrigir eventuais incompatibilidades do ambiente e registrar os testes efetivamente realizados antes da entrega.** O HTML do protótipo original foi usado como referência de estrutura visual.
 
+Também foi utilizado o *Claude (Anthropic)* como apoio na revisão do código (back-end, front-end e comparação com os protótipos), na execução dos testes automatizados (pytest) e do build do front-end, na organização da estrutura de pastas do projeto e na orientação para instalar e executar o sistema (VS Code e GitHub Codespaces). Os resultados e sugestões foram conferidos pelo grupo.
+
+## Testes realizados
+
+- pytest: 15 testes aprovados.
+- npm run build: sem erros.
+- Teste manual (GitHub Codespaces): cenários dos pedidos PED-0001 e PED-0002, criação de ordem com e sem confirmação de restrições, ajuste de prazo da OP-0004, mudança de sequência, edição de estoque, registro de progresso, persistência após recarregar a página e filtro por linha (L1/L2).
+
 ## Observações de entrega
 
 A pasta é um **projeto-fonte** pronto para instalar e executar localmente; não é um site hospedado. A aplicação precisa ser iniciada com dois terminais (API e interface). A instalação das dependências do Node.js requer acesso ao registro de pacotes npm. O repositório remoto GitHub e o link compartilhado do Trello devem ser adicionados pelo grupo no momento da entrega.
