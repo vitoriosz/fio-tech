@@ -46,6 +46,35 @@
    ```
 4. Abra **http://localhost:5173** no navegador. A documentação da API fica em **http://localhost:8000/docs**.
 
+### Rodar no GitHub Codespaces
+
+No repositório, **Code → Codespaces → Create codespace on main**. O Codespace é Linux, então use os comandos abaixo (não o `.bat`).
+
+Atalho, num único terminal:
+
+```bash
+cd Fio_Tech_Projeto_Completo/fio_tech_project
+bash INICIAR_LINUX_MAC.sh
+```
+
+Ou em dois terminais. Terminal 1, a API:
+
+```bash
+cd /workspaces/fio-tech/Fio_Tech_Projeto_Completo/fio_tech_project/backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+Terminal 2 (botão **+** do painel), a interface:
+
+```bash
+cd /workspaces/fio-tech/Fio_Tech_Projeto_Completo/fio_tech_project/frontend
+npm install
+npm run dev
+```
+
+Depois, na aba **Portas**, clique no globo da porta **5173**. Só a 5173 precisa ser aberta: a interface conversa com a API pela própria porta 5173. Se a pasta tiver outro nome, rode `ls /workspaces` para ver qual é. O `cd` com o caminho completo só funciona a partir da raiz; se o terminal já mostra `.../backend`, você já está na pasta certa.
+
 **Importante:** a primeira execução cria `backend/fio_tech.sqlite3` importando os sete JSON em `backend/data/`. As edições seguintes são gravadas no banco. Alterar os JSON depois da primeira execução **não** atualiza o banco automaticamente. Para reiniciar o conjunto de demonstração, desligue a API, faça uma cópia de segurança e apague `backend/fio_tech.sqlite3`; ao reiniciar, os sete JSON serão reimportados.
 
 ## Pastas
