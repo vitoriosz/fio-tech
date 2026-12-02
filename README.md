@@ -170,3 +170,16 @@ Foi utilizado o **ChatGPT (OpenAI, GPT-6)** como apoio à leitura e organizaçã
 ## Observações de entrega
 
 A pasta é um **projeto-fonte** pronto para instalar e executar localmente; não é um site hospedado. A aplicação precisa ser iniciada com dois terminais (API e interface). A instalação das dependências do Node.js requer acesso ao registro de pacotes npm. O repositório remoto GitHub deve ser adicionados pelo grupo no momento da entrega.
+
+## Prints do Site Fio Tech
+<img width="1916" height="878" alt="image" src="https://github.com/user-attachments/assets/f743ec3d-2360-45aa-bb33-73c6d2cadfde" />
+<img width="1823" height="715" alt="image" src="https://github.com/user-attachments/assets/180a8771-d383-4b13-835e-976b61180484" />
+<img width="1857" height="871" alt="image" src="https://github.com/user-attachments/assets/c3599b84-f1b5-4f71-92ae-fae541a23b81" />
+<img width="1842" height="876" alt="image" src="https://github.com/user-attachments/assets/042a4b83-7636-4c29-ac65-362fd468a90b" />
+<img width="1822" height="877" alt="image" src="https://github.com/user-attachments/assets/214ffddf-95d1-4849-8007-77fb1e1b8131" />
+<img width="1837" height="867" alt="image" src="https://github.com/user-attachments/assets/fad893aa-b705-47a0-981a-bf1f796b0b16" />
+
+
+
+
+
